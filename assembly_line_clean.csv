@@ -1,0 +1,481 @@
+ID,Station,Planned Hours,Actual Hours,Shift,Defect,Rework Hours
+1,Fuselage,40,44.5,Night,No_Defect,0.0
+1,Wings,30,26.9,Afternoon,No_Defect,0.0
+1,Tail,20,23.2,Night,No_Defect,0.0
+1,Engine,25,26.3,Night,Wiring,5.5
+1,Electrical,35,35.2,Afternoon,No_Defect,0.0
+1,Hydraulics,25,23.4,Night,No_Defect,0.0
+1,Interior,40,40.5,Morning,No_Defect,0.0
+1,Final Testing,15,18.0,Night,No_Defect,0.0
+2,Fuselage,40,43.1,Night,No_Defect,0.0
+2,Wings,30,27.4,Afternoon,No_Defect,0.0
+2,Tail,20,23.5,Night,Wiring,1.3
+2,Engine,25,26.9,Afternoon,No_Defect,0.0
+2,Electrical,35,44.0,Morning,No_Defect,0.0
+2,Hydraulics,25,30.0,Night,No_Defect,0.0
+2,Interior,40,41.9,Morning,No_Defect,0.0
+2,Final Testing,15,15.8,Morning,No_Defect,0.0
+3,Fuselage,40,41.5,Afternoon,No_Defect,0.0
+3,Wings,30,29.3,Night,No_Defect,0.0
+3,Tail,20,21.8,Afternoon,Riveting,3.1
+3,Engine,25,24.9,Afternoon,No_Defect,0.0
+3,Electrical,35,43.0,Morning,No_Defect,0.0
+3,Hydraulics,25,23.3,Morning,No_Defect,0.0
+3,Interior,40,44.9,Morning,No_Defect,0.0
+3,Final Testing,15,17.0,Morning,No_Defect,0.0
+4,Fuselage,40,41.4,Night,No_Defect,0.0
+4,Wings,30,31.2,Night,Riveting,2.8
+4,Tail,20,22.8,Night,No_Defect,0.0
+4,Engine,25,25.9,Morning,No_Defect,0.0
+4,Electrical,35,45.5,Morning,No_Defect,0.0
+4,Hydraulics,25,26.1,Morning,No_Defect,0.0
+4,Interior,40,48.6,Afternoon,No_Defect,0.0
+4,Final Testing,15,16.6,Afternoon,No_Defect,0.0
+5,Fuselage,40,38.0,Afternoon,No_Defect,0.0
+5,Wings,30,27.6,Morning,No_Defect,0.0
+5,Tail,20,22.9,Night,Wiring,4.1
+5,Engine,25,27.8,Morning,No_Defect,0.0
+5,Electrical,35,43.2,Morning,Wiring,5.3
+5,Hydraulics,25,24.7,Night,No_Defect,0.0
+5,Interior,40,39.6,Night,No_Defect,0.0
+5,Final Testing,15,18.4,Morning,No_Defect,0.0
+6,Fuselage,40,43.0,Afternoon,Wiring,6.0
+6,Wings,30,34.1,Night,No_Defect,0.0
+6,Tail,20,20.2,Night,Riveting,3.0
+6,Engine,25,27.6,Night,No_Defect,0.0
+6,Electrical,35,44.2,Afternoon,No_Defect,0.0
+6,Hydraulics,25,25.5,Afternoon,Finishing,3.9
+6,Interior,40,47.0,Night,No_Defect,0.0
+6,Final Testing,15,17.6,Morning,Wiring,1.9
+7,Fuselage,40,42.7,Morning,No_Defect,0.0
+7,Wings,30,30.2,Afternoon,No_Defect,0.0
+7,Tail,20,22.2,Night,No_Defect,0.0
+7,Engine,25,26.6,Morning,No_Defect,0.0
+7,Electrical,35,37.4,Afternoon,No_Defect,0.0
+7,Hydraulics,25,24.2,Afternoon,No_Defect,0.0
+7,Interior,40,38.1,Afternoon,No_Defect,0.0
+7,Final Testing,15,17.4,Night,No_Defect,0.0
+8,Fuselage,40,38.9,Morning,No_Defect,0.0
+8,Wings,30,37.3,Night,No_Defect,0.0
+8,Tail,20,18.3,Afternoon,No_Defect,0.0
+8,Engine,25,29.6,Night,No_Defect,0.0
+8,Electrical,35,36.4,Afternoon,No_Defect,0.0
+8,Hydraulics,25,24.2,Morning,No_Defect,0.0
+8,Interior,40,44.0,Night,No_Defect,0.0
+8,Final Testing,15,19.8,Night,Wiring,3.2
+9,Fuselage,40,42.8,Morning,No_Defect,0.0
+9,Wings,30,35.0,Night,No_Defect,0.0
+9,Tail,20,20.8,Night,No_Defect,0.0
+9,Engine,25,23.8,Afternoon,No_Defect,0.0
+9,Electrical,35,51.3,Night,No_Defect,0.0
+9,Hydraulics,25,24.5,Afternoon,No_Defect,0.0
+9,Interior,40,34.9,Afternoon,Finishing,3.8
+9,Final Testing,15,15.3,Morning,No_Defect,0.0
+10,Fuselage,40,39.2,Night,No_Defect,0.0
+10,Wings,30,31.5,Morning,Finishing,3.8
+10,Tail,20,21.3,Night,No_Defect,0.0
+10,Engine,25,26.7,Afternoon,No_Defect,0.0
+10,Electrical,35,41.9,Afternoon,Wiring,2.9
+10,Hydraulics,25,25.4,Morning,Wiring,1.5
+10,Interior,40,45.9,Night,No_Defect,0.0
+10,Final Testing,15,16.7,Morning,No_Defect,0.0
+11,Fuselage,40,41.8,Afternoon,No_Defect,0.0
+11,Wings,30,30.2,Night,No_Defect,0.0
+11,Tail,20,20.8,Night,No_Defect,0.0
+11,Engine,25,25.9,Night,No_Defect,0.0
+11,Electrical,35,41.6,Night,No_Defect,0.0
+11,Hydraulics,25,26.2,Afternoon,Wiring,5.1
+11,Interior,40,38.1,Morning,No_Defect,0.0
+11,Final Testing,15,18.6,Night,No_Defect,0.0
+12,Fuselage,40,45.3,Night,No_Defect,0.0
+12,Wings,30,33.8,Night,Wiring,1.3
+12,Tail,20,21.3,Afternoon,No_Defect,0.0
+12,Engine,25,24.8,Morning,No_Defect,0.0
+12,Electrical,35,41.9,Afternoon,No_Defect,0.0
+12,Hydraulics,25,24.8,Afternoon,No_Defect,0.0
+12,Interior,40,36.0,Night,No_Defect,0.0
+12,Final Testing,15,14.7,Afternoon,No_Defect,0.0
+13,Fuselage,40,34.7,Morning,No_Defect,0.0
+13,Wings,30,27.0,Morning,No_Defect,0.0
+13,Tail,20,22.5,Night,Finishing,1.1
+13,Engine,25,24.5,Night,No_Defect,0.0
+13,Electrical,35,42.1,Morning,No_Defect,0.0
+13,Hydraulics,25,28.2,Afternoon,No_Defect,0.0
+13,Interior,40,38.6,Afternoon,No_Defect,0.0
+13,Final Testing,15,18.5,Afternoon,No_Defect,0.0
+14,Fuselage,40,39.2,Night,No_Defect,0.0
+14,Wings,30,29.4,Morning,No_Defect,0.0
+14,Tail,20,18.1,Morning,Wiring,5.4
+14,Engine,25,24.2,Morning,No_Defect,0.0
+14,Electrical,35,47.4,Morning,No_Defect,0.0
+14,Hydraulics,25,22.4,Night,No_Defect,0.0
+14,Interior,40,45.0,Night,Finishing,1.8
+14,Final Testing,15,17.7,Morning,No_Defect,0.0
+15,Fuselage,40,37.6,Afternoon,No_Defect,0.0
+15,Wings,30,25.7,Morning,Wiring,3.7
+15,Tail,20,20.1,Morning,Riveting,5.8
+15,Engine,25,23.7,Morning,No_Defect,0.0
+15,Electrical,35,44.8,Morning,No_Defect,0.0
+15,Hydraulics,25,25.1,Afternoon,No_Defect,0.0
+15,Interior,40,50.1,Night,Wiring,4.0
+15,Final Testing,15,16.8,Afternoon,No_Defect,0.0
+16,Fuselage,40,38.8,Night,No_Defect,0.0
+16,Wings,30,30.5,Afternoon,No_Defect,0.0
+16,Tail,20,20.4,Morning,No_Defect,0.0
+16,Engine,25,28.4,Morning,No_Defect,0.0
+16,Electrical,35,47.4,Morning,No_Defect,0.0
+16,Hydraulics,25,25.9,Morning,No_Defect,0.0
+16,Interior,40,49.6,Night,Riveting,4.0
+16,Final Testing,15,16.4,Night,Wiring,3.1
+17,Fuselage,40,40.4,Night,No_Defect,0.0
+17,Wings,30,27.2,Afternoon,No_Defect,0.0
+17,Tail,20,19.2,Afternoon,No_Defect,0.0
+17,Engine,25,21.6,Afternoon,No_Defect,0.0
+17,Electrical,35,46.5,Afternoon,No_Defect,0.0
+17,Hydraulics,25,26.4,Night,Finishing,2.4
+17,Interior,40,36.8,Night,No_Defect,0.0
+17,Final Testing,15,16.7,Night,No_Defect,0.0
+18,Fuselage,40,41.3,Afternoon,Wiring,1.1
+18,Wings,30,32.5,Morning,No_Defect,0.0
+18,Tail,20,25.9,Night,No_Defect,0.0
+18,Engine,25,32.3,Afternoon,No_Defect,0.0
+18,Electrical,35,49.2,Night,No_Defect,0.0
+18,Hydraulics,25,22.5,Afternoon,No_Defect,0.0
+18,Interior,40,34.0,Night,No_Defect,0.0
+18,Final Testing,15,17.7,Afternoon,Riveting,4.1
+19,Fuselage,40,39.6,Night,No_Defect,0.0
+19,Wings,30,31.1,Night,No_Defect,0.0
+19,Tail,20,18.8,Morning,No_Defect,0.0
+19,Engine,25,24.6,Afternoon,No_Defect,0.0
+19,Electrical,35,48.4,Afternoon,No_Defect,0.0
+19,Hydraulics,25,27.4,Night,No_Defect,0.0
+19,Interior,40,42.6,Night,No_Defect,0.0
+19,Final Testing,15,16.6,Night,No_Defect,0.0
+20,Fuselage,40,33.3,Afternoon,Riveting,5.7
+20,Wings,30,28.5,Afternoon,No_Defect,0.0
+20,Tail,20,19.9,Afternoon,No_Defect,0.0
+20,Engine,25,31.8,Night,No_Defect,0.0
+20,Electrical,35,44.4,Morning,Wiring,1.4
+20,Hydraulics,25,27.5,Afternoon,No_Defect,0.0
+20,Interior,40,38.0,Morning,No_Defect,0.0
+20,Final Testing,15,16.4,Night,No_Defect,0.0
+21,Fuselage,40,36.1,Afternoon,No_Defect,0.0
+21,Wings,30,27.8,Afternoon,No_Defect,0.0
+21,Tail,20,24.3,Afternoon,No_Defect,0.0
+21,Engine,25,22.9,Afternoon,No_Defect,0.0
+21,Electrical,35,51.2,Night,No_Defect,0.0
+21,Hydraulics,25,22.7,Afternoon,Riveting,5.8
+21,Interior,40,43.7,Afternoon,No_Defect,0.0
+21,Final Testing,15,17.9,Morning,No_Defect,0.0
+22,Fuselage,40,41.4,Morning,No_Defect,0.0
+22,Wings,30,29.9,Afternoon,No_Defect,0.0
+22,Tail,20,21.3,Night,No_Defect,0.0
+22,Engine,25,28.2,Night,No_Defect,0.0
+22,Electrical,35,41.8,Afternoon,Wiring,5.2
+22,Hydraulics,25,21.9,Afternoon,Riveting,1.6
+22,Interior,40,34.9,Afternoon,Finishing,1.3
+22,Final Testing,15,17.6,Morning,Finishing,5.2
+23,Fuselage,40,46.3,Morning,Riveting,1.8
+23,Wings,30,30.5,Afternoon,No_Defect,0.0
+23,Tail,20,19.8,Morning,No_Defect,0.0
+23,Engine,25,25.7,Morning,No_Defect,0.0
+23,Electrical,35,49.5,Morning,No_Defect,0.0
+23,Hydraulics,25,25.5,Morning,No_Defect,0.0
+23,Interior,40,38.4,Afternoon,Wiring,1.3
+23,Final Testing,15,20.7,Night,No_Defect,0.0
+24,Fuselage,40,45.0,Night,No_Defect,0.0
+24,Wings,30,34.6,Afternoon,No_Defect,0.0
+24,Tail,20,20.4,Afternoon,No_Defect,0.0
+24,Engine,25,26.3,Morning,No_Defect,0.0
+24,Electrical,35,37.8,Morning,Wiring,1.5
+24,Hydraulics,25,29.1,Afternoon,No_Defect,0.0
+24,Interior,40,46.9,Afternoon,No_Defect,0.0
+24,Final Testing,15,16.9,Morning,No_Defect,0.0
+25,Fuselage,40,38.5,Afternoon,No_Defect,0.0
+25,Wings,30,34.4,Morning,No_Defect,0.0
+25,Tail,20,17.8,Morning,No_Defect,0.0
+25,Engine,25,24.6,Night,No_Defect,0.0
+25,Electrical,35,46.6,Afternoon,No_Defect,0.0
+25,Hydraulics,25,24.0,Afternoon,Riveting,3.7
+25,Interior,40,43.2,Night,No_Defect,0.0
+25,Final Testing,15,18.4,Night,Wiring,5.5
+26,Fuselage,40,44.7,Night,No_Defect,0.0
+26,Wings,30,34.2,Afternoon,No_Defect,0.0
+26,Tail,20,21.8,Night,Wiring,3.4
+26,Engine,25,26.6,Afternoon,No_Defect,0.0
+26,Electrical,35,37.6,Night,No_Defect,0.0
+26,Hydraulics,25,26.9,Night,No_Defect,0.0
+26,Interior,40,36.6,Afternoon,No_Defect,0.0
+26,Final Testing,15,16.4,Night,No_Defect,0.0
+27,Fuselage,40,36.5,Afternoon,Wiring,1.4
+27,Wings,30,31.3,Night,Wiring,4.9
+27,Tail,20,21.8,Morning,No_Defect,0.0
+27,Engine,25,23.4,Night,No_Defect,0.0
+27,Electrical,35,43.9,Afternoon,No_Defect,0.0
+27,Hydraulics,25,25.7,Night,No_Defect,0.0
+27,Interior,40,38.7,Afternoon,No_Defect,0.0
+27,Final Testing,15,20.5,Night,Riveting,2.0
+28,Fuselage,40,42.2,Morning,Wiring,5.9
+28,Wings,30,34.0,Morning,No_Defect,0.0
+28,Tail,20,19.7,Afternoon,No_Defect,0.0
+28,Engine,25,25.2,Night,No_Defect,0.0
+28,Electrical,35,46.2,Night,No_Defect,0.0
+28,Hydraulics,25,25.6,Afternoon,No_Defect,0.0
+28,Interior,40,40.7,Afternoon,No_Defect,0.0
+28,Final Testing,15,15.4,Afternoon,No_Defect,0.0
+29,Fuselage,40,43.6,Night,No_Defect,0.0
+29,Wings,30,30.7,Afternoon,Riveting,2.0
+29,Tail,20,25.0,Afternoon,No_Defect,0.0
+29,Engine,25,32.1,Night,Riveting,5.6
+29,Electrical,35,40.0,Morning,No_Defect,0.0
+29,Hydraulics,25,26.2,Night,No_Defect,0.0
+29,Interior,40,34.1,Morning,No_Defect,0.0
+29,Final Testing,15,16.2,Morning,No_Defect,0.0
+30,Fuselage,40,44.6,Night,No_Defect,0.0
+30,Wings,30,36.3,Night,No_Defect,0.0
+30,Tail,20,20.0,Night,Riveting,5.7
+30,Engine,25,25.3,Night,No_Defect,0.0
+30,Electrical,35,34.4,Afternoon,No_Defect,0.0
+30,Hydraulics,25,24.6,Afternoon,No_Defect,0.0
+30,Interior,40,35.8,Morning,No_Defect,0.0
+30,Final Testing,15,16.3,Morning,No_Defect,0.0
+31,Fuselage,40,36.5,Morning,No_Defect,0.0
+31,Wings,30,29.7,Morning,Finishing,4.9
+31,Tail,20,16.5,Afternoon,Wiring,3.7
+31,Engine,25,23.0,Night,No_Defect,0.0
+31,Electrical,35,57.3,Night,No_Defect,0.0
+31,Hydraulics,25,21.8,Afternoon,No_Defect,0.0
+31,Interior,40,38.4,Night,Riveting,4.4
+31,Final Testing,15,22.1,Night,No_Defect,0.0
+32,Fuselage,40,55.7,Night,No_Defect,0.0
+32,Wings,30,26.5,Afternoon,No_Defect,0.0
+32,Tail,20,19.3,Morning,No_Defect,0.0
+32,Engine,25,28.0,Night,No_Defect,0.0
+32,Electrical,35,51.4,Morning,No_Defect,0.0
+32,Hydraulics,25,22.5,Afternoon,No_Defect,0.0
+32,Interior,40,39.0,Morning,No_Defect,0.0
+32,Final Testing,15,20.1,Night,Riveting,3.6
+33,Fuselage,40,41.7,Afternoon,No_Defect,0.0
+33,Wings,30,28.9,Morning,No_Defect,0.0
+33,Tail,20,19.7,Morning,No_Defect,0.0
+33,Engine,25,21.6,Afternoon,Finishing,3.4
+33,Electrical,35,42.8,Afternoon,No_Defect,0.0
+33,Hydraulics,25,26.2,Night,No_Defect,0.0
+33,Interior,40,40.9,Morning,No_Defect,0.0
+33,Final Testing,15,17.6,Night,No_Defect,0.0
+34,Fuselage,40,41.9,Afternoon,No_Defect,0.0
+34,Wings,30,35.6,Night,No_Defect,0.0
+34,Tail,20,20.3,Morning,No_Defect,0.0
+34,Engine,25,25.9,Morning,Riveting,5.9
+34,Electrical,35,44.0,Morning,No_Defect,0.0
+34,Hydraulics,25,25.0,Afternoon,No_Defect,0.0
+34,Interior,40,40.1,Night,No_Defect,0.0
+34,Final Testing,15,17.8,Morning,No_Defect,0.0
+35,Fuselage,40,39.6,Afternoon,No_Defect,0.0
+35,Wings,30,36.3,Morning,No_Defect,0.0
+35,Tail,20,24.9,Night,Riveting,4.9
+35,Engine,25,28.1,Night,No_Defect,0.0
+35,Electrical,35,43.6,Night,No_Defect,0.0
+35,Hydraulics,25,24.0,Night,No_Defect,0.0
+35,Interior,40,44.8,Afternoon,Wiring,4.2
+35,Final Testing,15,19.1,Night,No_Defect,0.0
+36,Fuselage,40,41.9,Morning,No_Defect,0.0
+36,Wings,30,26.8,Night,Wiring,4.4
+36,Tail,20,23.7,Night,No_Defect,0.0
+36,Engine,25,28.2,Night,Finishing,2.9
+36,Electrical,35,38.9,Afternoon,No_Defect,0.0
+36,Hydraulics,25,25.7,Night,No_Defect,0.0
+36,Interior,40,41.1,Afternoon,No_Defect,0.0
+36,Final Testing,15,17.4,Morning,Riveting,4.7
+37,Fuselage,40,41.9,Night,No_Defect,0.0
+37,Wings,30,29.7,Morning,No_Defect,0.0
+37,Tail,20,19.5,Morning,No_Defect,0.0
+37,Engine,25,25.4,Afternoon,No_Defect,0.0
+37,Electrical,35,50.2,Morning,No_Defect,0.0
+37,Hydraulics,25,20.1,Night,No_Defect,0.0
+37,Interior,40,39.1,Afternoon,Riveting,4.7
+37,Final Testing,15,17.6,Morning,No_Defect,0.0
+38,Fuselage,40,44.5,Night,No_Defect,0.0
+38,Wings,30,28.9,Afternoon,No_Defect,0.0
+38,Tail,20,16.5,Morning,No_Defect,0.0
+38,Engine,25,27.9,Night,No_Defect,0.0
+38,Electrical,35,51.2,Afternoon,No_Defect,0.0
+38,Hydraulics,25,21.2,Morning,No_Defect,0.0
+38,Interior,40,47.0,Night,No_Defect,0.0
+38,Final Testing,15,16.7,Afternoon,No_Defect,0.0
+39,Fuselage,40,43.0,Night,No_Defect,0.0
+39,Wings,30,28.9,Night,No_Defect,0.0
+39,Tail,20,21.3,Afternoon,No_Defect,0.0
+39,Engine,25,30.6,Night,No_Defect,0.0
+39,Electrical,35,46.2,Morning,No_Defect,0.0
+39,Hydraulics,25,29.3,Morning,Wiring,1.7
+39,Interior,40,44.7,Afternoon,No_Defect,0.0
+39,Final Testing,15,19.5,Night,No_Defect,0.0
+40,Fuselage,40,47.0,Afternoon,No_Defect,0.0
+40,Wings,30,31.3,Afternoon,No_Defect,0.0
+40,Tail,20,23.4,Night,No_Defect,0.0
+40,Engine,25,26.2,Night,No_Defect,0.0
+40,Electrical,35,47.5,Night,No_Defect,0.0
+40,Hydraulics,25,23.3,Morning,Riveting,4.9
+40,Interior,40,47.5,Night,No_Defect,0.0
+40,Final Testing,15,15.2,Afternoon,No_Defect,0.0
+41,Fuselage,40,43.1,Afternoon,No_Defect,0.0
+41,Wings,30,29.4,Afternoon,Riveting,5.1
+41,Tail,20,22.3,Morning,No_Defect,0.0
+41,Engine,25,26.9,Morning,No_Defect,0.0
+41,Electrical,35,51.8,Afternoon,No_Defect,0.0
+41,Hydraulics,25,28.9,Night,No_Defect,0.0
+41,Interior,40,36.4,Night,Finishing,3.0
+41,Final Testing,15,17.1,Morning,No_Defect,0.0
+42,Fuselage,40,38.1,Night,No_Defect,0.0
+42,Wings,30,28.4,Morning,No_Defect,0.0
+42,Tail,20,24.8,Night,No_Defect,0.0
+42,Engine,25,26.6,Afternoon,Wiring,1.7
+42,Electrical,35,40.8,Afternoon,No_Defect,0.0
+42,Hydraulics,25,24.3,Night,No_Defect,0.0
+42,Interior,40,40.1,Afternoon,Riveting,2.8
+42,Final Testing,15,16.4,Night,Wiring,2.2
+43,Fuselage,40,37.3,Afternoon,No_Defect,0.0
+43,Wings,30,33.4,Night,No_Defect,0.0
+43,Tail,20,22.3,Afternoon,No_Defect,0.0
+43,Engine,25,26.5,Morning,No_Defect,0.0
+43,Electrical,35,44.599999999999994,Night,No_Defect,0.0
+43,Hydraulics,25,25.8,Afternoon,No_Defect,0.0
+43,Interior,40,40.3,Afternoon,Riveting,4.1
+43,Final Testing,15,17.9,Morning,Riveting,5.4
+44,Fuselage,40,46.5,Morning,Wiring,5.5
+44,Wings,30,23.8,Afternoon,Finishing,5.0
+44,Tail,20,18.8,Morning,No_Defect,0.0
+44,Engine,25,28.6,Night,No_Defect,0.0
+44,Electrical,35,39.9,Night,No_Defect,0.0
+44,Hydraulics,25,31.0,Night,No_Defect,0.0
+44,Interior,40,44.8,Night,No_Defect,0.0
+44,Final Testing,15,18.7,Afternoon,No_Defect,0.0
+45,Fuselage,40,37.7,Morning,No_Defect,0.0
+45,Wings,30,32.4,Afternoon,No_Defect,0.0
+45,Tail,20,22.1,Afternoon,No_Defect,0.0
+45,Engine,25,27.6,Night,No_Defect,0.0
+45,Electrical,35,44.8,Morning,No_Defect,0.0
+45,Hydraulics,25,25.7,Afternoon,No_Defect,0.0
+45,Interior,40,36.5,Afternoon,Wiring,5.2
+45,Final Testing,15,17.0,Morning,Wiring,6.0
+46,Fuselage,40,39.4,Morning,No_Defect,0.0
+46,Wings,30,31.2,Afternoon,No_Defect,0.0
+46,Tail,20,22.0,Morning,No_Defect,0.0
+46,Engine,25,22.4,Morning,No_Defect,0.0
+46,Electrical,35,43.2,Afternoon,Wiring,2.3
+46,Hydraulics,25,28.7,Morning,No_Defect,0.0
+46,Interior,40,37.0,Afternoon,No_Defect,0.0
+46,Final Testing,15,15.9,Morning,No_Defect,0.0
+47,Fuselage,40,40.8,Morning,No_Defect,0.0
+47,Wings,30,32.5,Afternoon,Finishing,2.5
+47,Tail,20,21.6,Night,No_Defect,0.0
+47,Engine,25,28.3,Afternoon,No_Defect,0.0
+47,Electrical,35,51.3,Night,No_Defect,0.0
+47,Hydraulics,25,27.1,Afternoon,No_Defect,0.0
+47,Interior,40,42.2,Afternoon,Riveting,3.0
+47,Final Testing,15,21.3,Afternoon,Finishing,5.2
+48,Fuselage,40,42.3,Night,No_Defect,0.0
+48,Wings,30,25.9,Night,No_Defect,0.0
+48,Tail,20,25.1,Night,No_Defect,0.0
+48,Engine,25,25.8,Night,No_Defect,0.0
+48,Electrical,35,44.2,Afternoon,Wiring,2.3
+48,Hydraulics,25,28.3,Afternoon,No_Defect,0.0
+48,Interior,40,36.3,Night,No_Defect,0.0
+48,Final Testing,15,15.1,Morning,Wiring,4.4
+49,Fuselage,40,33.6,Afternoon,No_Defect,0.0
+49,Wings,30,30.5,Night,No_Defect,0.0
+49,Tail,20,20.9,Afternoon,No_Defect,0.0
+49,Engine,25,26.3,Morning,No_Defect,0.0
+49,Electrical,35,45.0,Afternoon,No_Defect,0.0
+49,Hydraulics,25,21.5,Morning,No_Defect,0.0
+49,Interior,40,33.3,Night,Finishing,3.2
+49,Final Testing,15,18.8,Night,Finishing,2.3
+50,Fuselage,40,38.1,Morning,No_Defect,0.0
+50,Wings,30,31.4,Afternoon,No_Defect,0.0
+50,Tail,20,23.1,Night,No_Defect,0.0
+50,Engine,25,27.3,Night,Finishing,5.2
+50,Electrical,35,47.1,Morning,No_Defect,0.0
+50,Hydraulics,25,25.6,Afternoon,No_Defect,0.0
+50,Interior,40,42.1,Afternoon,No_Defect,0.0
+50,Final Testing,15,16.0,Afternoon,No_Defect,0.0
+51,Fuselage,40,39.3,Morning,No_Defect,0.0
+51,Wings,30,30.6,Morning,No_Defect,0.0
+51,Tail,20,23.3,Night,No_Defect,0.0
+51,Engine,25,24.0,Morning,Wiring,5.0
+51,Electrical,35,46.0,Morning,Wiring,1.4
+51,Hydraulics,25,24.3,Morning,No_Defect,0.0
+51,Interior,40,39.5,Morning,No_Defect,0.0
+51,Final Testing,15,18.6,Morning,No_Defect,0.0
+52,Fuselage,40,32.0,Afternoon,Wiring,1.9
+52,Wings,30,28.2,Night,No_Defect,0.0
+52,Tail,20,17.0,Morning,Wiring,3.1
+52,Engine,25,19.2,Morning,No_Defect,0.0
+52,Electrical,35,40.8,Morning,Wiring,5.3
+52,Hydraulics,25,26.9,Afternoon,No_Defect,0.0
+52,Interior,40,38.9,Morning,No_Defect,0.0
+52,Final Testing,15,19.0,Night,No_Defect,0.0
+53,Fuselage,40,44.4,Afternoon,No_Defect,0.0
+53,Wings,30,36.7,Night,No_Defect,0.0
+53,Tail,20,19.9,Afternoon,No_Defect,0.0
+53,Engine,25,28.4,Afternoon,No_Defect,0.0
+53,Electrical,35,47.6,Night,No_Defect,0.0
+53,Hydraulics,25,22.9,Afternoon,No_Defect,0.0
+53,Interior,40,40.6,Night,No_Defect,0.0
+53,Final Testing,15,15.9,Night,Wiring,3.3
+54,Fuselage,40,36.4,Afternoon,No_Defect,0.0
+54,Wings,30,31.2,Night,No_Defect,0.0
+54,Tail,20,21.6,Morning,Wiring,3.3
+54,Engine,25,31.6,Night,Wiring,2.4
+54,Electrical,35,40.8,Night,No_Defect,0.0
+54,Hydraulics,25,28.1,Night,Wiring,5.5
+54,Interior,40,35.8,Morning,No_Defect,0.0
+54,Final Testing,15,19.5,Night,No_Defect,0.0
+55,Fuselage,40,39.5,Afternoon,No_Defect,0.0
+55,Wings,30,24.5,Morning,No_Defect,0.0
+55,Tail,20,21.9,Morning,No_Defect,0.0
+55,Engine,25,26.3,Afternoon,No_Defect,0.0
+55,Electrical,35,41.4,Morning,No_Defect,0.0
+55,Hydraulics,25,22.3,Morning,No_Defect,0.0
+55,Interior,40,37.4,Afternoon,No_Defect,0.0
+55,Final Testing,15,17.9,Afternoon,No_Defect,0.0
+56,Fuselage,40,39.2,Morning,No_Defect,0.0
+56,Wings,30,33.5,Night,No_Defect,0.0
+56,Tail,20,22.4,Night,No_Defect,0.0
+56,Engine,25,28.3,Afternoon,No_Defect,0.0
+56,Electrical,35,45.6,Night,No_Defect,0.0
+56,Hydraulics,25,21.3,Afternoon,No_Defect,0.0
+56,Interior,40,44.3,Morning,Wiring,5.3
+56,Final Testing,15,16.7,Morning,No_Defect,0.0
+57,Fuselage,40,48.1,Night,Finishing,2.1
+57,Wings,30,33.7,Night,No_Defect,0.0
+57,Tail,20,21.3,Night,No_Defect,0.0
+57,Engine,25,25.9,Morning,No_Defect,0.0
+57,Electrical,35,52.2,Morning,No_Defect,0.0
+57,Hydraulics,25,30.2,Morning,Wiring,4.8
+57,Interior,40,40.3,Morning,Finishing,1.6
+57,Final Testing,15,17.5,Morning,Wiring,4.9
+58,Fuselage,40,44.3,Afternoon,No_Defect,0.0
+58,Wings,30,27.5,Morning,No_Defect,0.0
+58,Tail,20,22.4,Night,No_Defect,0.0
+58,Engine,25,24.9,Afternoon,No_Defect,0.0
+58,Electrical,35,45.1,Morning,No_Defect,0.0
+58,Hydraulics,25,22.9,Afternoon,No_Defect,0.0
+58,Interior,40,36.3,Night,No_Defect,0.0
+58,Final Testing,15,13.7,Morning,Wiring,4.7
+59,Fuselage,40,35.5,Morning,No_Defect,0.0
+59,Wings,30,28.6,Morning,No_Defect,0.0
+59,Tail,20,21.0,Night,No_Defect,0.0
+59,Engine,25,29.8,Morning,No_Defect,0.0
+59,Electrical,35,44.599999999999994,Afternoon,No_Defect,0.0
+59,Hydraulics,25,22.6,Afternoon,No_Defect,0.0
+59,Interior,40,44.7,Night,No_Defect,0.0
+59,Final Testing,15,16.6,Morning,No_Defect,0.0
+60,Fuselage,40,42.0,Night,Wiring,5.6
+60,Wings,30,33.0,Night,No_Defect,0.0
+60,Tail,20,21.2,Afternoon,No_Defect,0.0
+60,Engine,25,24.2,Morning,No_Defect,0.0
+60,Electrical,35,52.3,Night,No_Defect,0.0
+60,Hydraulics,25,22.1,Morning,No_Defect,0.0
+60,Interior,40,40.0,Afternoon,No_Defect,0.0
+60,Final Testing,15,21.7,Afternoon,No_Defect,0.0
